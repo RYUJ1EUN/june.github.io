@@ -1,0 +1,99 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "distill";
+@use "cv";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+@use "font-awesome/fontawesome";
+@use "font-awesome/brands";
+@use "font-awesome/solid";
+@use "font-awesome/regular";
+
+
+body {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10+ */
+  user-select: none; /* Standard syntax */
+}
+
+/* 푸터 하단 고정 해제 및 투명화 */
+footer.fixed-bottom {
+  position: relative;             /* 화면에 고정되지 않고 페이지 끝에 위치 */
+  background-color: transparent;  /* 검은색 배경 제거 */
+  padding-top: 40px;              /* 위아래 여백 추가 */
+  padding-bottom: 40px;
+  
+  .container {
+    color: var(--global-text-color); /* 글자색을 본문 색상과 맞춤 */
+    border-top: 1px solid var(--global-divider-color); /* 상단에 얇은 구분선 추가 */
+  }
+
+  /* 링크 글자색 설정 */
+  a {
+    color: var(--global-text-color) !important; /* 링크도 일반 글자색과 동일하게 */
+    text-decoration: none; /* underline : 밑줄 추가 (선택 사항) */
+    
+    &:hover {
+      color: var(--global-theme-color) !important; /* 마우스 올렸을 때만 테마 색상으로 강조 */
+      text-decoration: none;
+    }
+  }
+}
+
+
+/* BLOG 페이지(목록)의 메인 제목 크기만 줄이기 */
+.post .post-title {
+  font-size: 1.5rem !important; /* BLOG 타이틀 크기 */
+  font-weight: 700;
+  color: var(--global-theme-color); /* BLOG 제목만 테마 색상 강조(선택 사항) */
+}
+
+
+/* --- 줄 간격, 문단 사이 여백 설정 --- */
+body, p, li{
+  line-height: 2 !important;   /* 줄 간격 (위아래 줄 사이), 보통 기본은 1.5 */
+  // margin-bottom: 1.2em !important; /* 문단 간격 (문단과 문단 사이 여백, 기본은 보통 1.5rem 이상) */
+}
+
+
+/* --- 인용구 스타일 커스텀 --- */
+blockquote {
+  font-size: 0.92rem !important; /* 기본보다 약간 작게 설정 (취향에 따라 0.9 ~ 1.0 사이 추천) */
+  // color: #555 !important;        /* 글씨 색상을 살짝 연하게 하여 일반 본문과 차이를 둡니다 */
+  margin: 1rem 10px !important; /* 위아래 여백 조절 */
+  padding: 0.5rem 15px !important; /* 선과 글자 사이의 간격 */
+}
+
+blockquote p {
+  line-height: 2 !important;
+  // margin-bottom: 0.5rem !important;
+}
