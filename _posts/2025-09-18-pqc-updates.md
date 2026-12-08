@@ -2,7 +2,7 @@
 layout: post
 title: "PQC 동향 (~ '24.10)"
 date: 2025-09-18
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 tags: [Cryptography, PQC]
 categories: [Research]
 ---
@@ -103,6 +103,7 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
     - RSA와 ECC에 대한 철회 일정은 앞당길 것으로 예상함
 
 
+
 ##### CRYSTALS 팀과 전문가 반응
 
 - [Anthropic's quantum lattice algorithm](https://groups.google.com/a/list.nist.gov/g/pqc-forum/c/No-cfdfij_M/m/t3n__WBiBQAJ)
@@ -129,6 +130,12 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
 - [NSA urges faster encryption upgrades as AI discovery raises security risks](https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html)
 
 
+
+#### 26.12.05 [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+
+- 최근 발표한 연구들이 PQC를 위협하지 않는다는 의견을 정리한 성명 공개.
+- 굳이? 싶은 성명 발표 이후 오히려 커뮤니티 내에서 사람들의 반응이 좋지 않다.
+- 전문가들은 정부에서 암호와 수학, AI 기술의 발전을 통제하는 것 자체에 반감을 가지는 것으로 보임
 
 
 <br>
