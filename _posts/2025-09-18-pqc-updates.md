@@ -101,7 +101,7 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
     - 최근 Anthropic이 발표한 연구가 PQC 안전성을 위협하지 않는다고 봄
     - AI를 사용하여 raw RSA 1024 서명에 대한 위조 공격을 실험적으로 성공했다는 점을 고려할 때 더 빠른 PQC 전환이 필요함
     - RSA와 ECC에 대한 철회 일정은 앞당길 것으로 예상함
-
+8. Anthropic에서 널리 사용되는 암호체계의 보안을 깨기 위한 새로운 공격 방법을 개발하거나 그 보안 기반이 되는 수학적 문제를 해결하는 행위를 금지한다는 정책을 발표함
 
 
 ##### CRYSTALS 팀과 전문가 반응
@@ -137,6 +137,21 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
 - 굳이? 싶은 성명 발표 이후 오히려 커뮤니티 내에서 사람들의 반응이 좋지 않다.
 - 전문가들은 정부에서 암호와 수학, AI 기술의 발전을 통제하는 것 자체에 반감을 가지는 것으로 보임
 
+
+#### 26.12.08 [https://claude.com/changelog/cyber-safeguards-cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+
+``We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.``
+
+
+#### 26.12.08 [AI safety can’t wait -- We need bold action now to protect the public](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
+
+- Microsoft는 ``AI 회사들의 자율 규제만으로는 부족하니, 사고가 나기 전에 정부가 법적 권한으로 개입해야 한다``는 의견을 밝히며. 다음 5 단계를 제안함
+    1. 개발과 사용에 법적 제한
+    2. 최신 모델에 대해 정부 평가 및 안전 규정 도입
+    3. AI의 오용 방지를 위한 기술 도입 및 조치
+    4. 사회의 회복탄력성과 대응 역량 구축
+    5. 국제적 협력 강화
+- 의회에 2027년 상반기 안에 초당적이고 포괄적인 AI 안전법을 통과시키라고 요구함
 
 <br>
 <br>
