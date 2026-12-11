@@ -2,7 +2,7 @@
 layout: post
 title: "PQC 동향 (~ '24.10)"
 date: 2025-09-18
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 tags: [Cryptography, PQC]
 categories: [Research]
 ---
@@ -152,6 +152,32 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
     4. 사회의 회복탄력성과 대응 역량 구축
     5. 국제적 협력 강화
 - 의회에 2027년 상반기 안에 초당적이고 포괄적인 AI 안전법을 통과시키라고 요구함
+
+
+
+
+
+
+
+#### 26.12.09 [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
+- 타원곡선에 대한 AI 공격 우려의 대응으로 NSA는 AI를 사용한 연구 자체를 막음. 이에 따라 Google, OpenAI, Anthropic은 AI 기반 암호 연구를 중단함
+- 일시적인 제재는 암호학자들이 AI를 사용하여 암호 알고리즘을 분석하는 것을 막을 수 없음. 오히려 학계는 사용할 수 있는 AI 모델로 옮겨갈 것이고, 이는 기술 주도권의 이동을 불러올 것임
+
+- NSA는 암호 알고리즘의 사용을 "~를 사용하면 안 됨"이 아닌 "~를 사용해야 함" 형식으로 제시함. 이때 기존에 사용하던 암호 알고리즘이 사용하면 안되는 알고리즘인지 확인하는 것은 개발·관라지의 몫임
+    - 본 고의 저자는 해당 형식이 의도적이라고 바라봄
+- 암호 알고리즘이나 파라미터 선택을 NSA의 권고에만 의존하는 것은 매우 위험하며, 독립적인 판단 하에 선택할 필요가 있음
+
+
+
+
+
+
+
+
+
+
+
 
 <br>
 <br>
