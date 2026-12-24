@@ -7,7 +7,42 @@ tags: [Cryptography, PQC]
 categories: [Research]
 ---
 
+### 26.12.22 [Congress of the United States Washington, DC 20515](https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf)
 
+- 금융 서비스 리더에게 PQC 즉시 전환을 촉구하는 서한
+- 하원 상설특별정보위원회 위원장, 상설특별정보위원회 간사, 금융서비스위원회 위원장, 금융서비스위원회 간사가 서명함
+- 명시된 기한, 알고리즘, 제재 조항이 없어으며, 법적 강제력이 있는 문서는 아닌 것으로 보임
+
+* "We write to you as ... committees to underscore the urgency of the efforts that your institutions **should be undertaking to immediately transition** to post-quantum cryptography."
+* 금융권에서 암호 전환이 지연되면 타 분야보다 큰 문제가 발생할 수 있음을 강조함
+* 모든 규모의 기관이 협조적으로 전환에 참여할 것을 촉구하며, 기관 및 업계가 미정부로부터 지원을 받을 수 있도록 준비하겠다고 말함
+
+관련 페이지
+
+- [Press Releases - Intelligence and Financial Services Lawmakers Push Financial Services Industry to Urgently Embrace Post-Quantum Cryptography](https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285)
+
+<br>
+<br>
+---
+
+### 26.12.22 [GitHub/Anthropics/crypto-notes](https://github.com/anthropics/crypto-notes)
+
+Anthropics에서 깃헙에 크립토 노트를 공개함
+
+- 222번까지 순차적으로 번호가 매겨진 노트들을 공개함
+    * 고속 구현이나 PQC 표준 기계어 증명같은 응용 연구
+    * 공개키 암호 기반문제에 관한 연구
+    * 대칭키 암호 프리미티브에 관한 연구
+    * MPC, SS, OT, 난독화 등에 대한 기반 연구
+    * 순수 수학 및 계산 복잡도 관련 연구
+
+- 암호학적으로 critical한 결과들을 (일부러) 발표하지는 않았다고 판단됨
+
+
+
+<br>
+<br>
+---
 
 ### 26.12.03 [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
@@ -67,6 +102,13 @@ NSS의 소유자와 운영자는 CNSA 2.0(Commercial National Security Algorithm
 본문에는 각 절차를 위한 보다 구체적인 행동 지침이 제시되어 있음
 
 부록으로 권고 암호 알고리즘 목록을 명시함
+
+
+##### 국내에서는 불안에 따른 선동으로 전환 일정에 대한 오보가 퍼지면서 정정 보도가 발표됨
+
+- 26.12.10. [정부가 2031년으로 예정된 양자 내성 암호 전환 시점을 1년 앞당기기 위한 협의에 본격 착수했다는 내용은 사실이 아닙니다.](https://www.msit.go.kr/bbs/view.do?sCode=user&mId=309&mPid=208&bbsSeqNo=86&nttSeqNo=3186389)
+
+근데 최근 상황보면 당기긴 해야 할 듯?
 
 
 <br>
