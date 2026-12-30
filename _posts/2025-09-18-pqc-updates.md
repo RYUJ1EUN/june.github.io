@@ -35,14 +35,12 @@ categories: [Research]
 - 기타: MAC(CMAC, HMAC), 인증 암호(ChaCha20-Poly1305), 엔티티 인증
 
 
-- PQC
-
 | 기술 분류 | 암호 기술 | 보안 카테고리 | 비고 |
 | --- | --- | --- | --- |
 | 공개키 서명 | ML-DSA (44 / 65 / 87) | Cat. 1·2 / 3 / 5 | 가급적 65 또는 87 권장(장기 보호 데이터 강력 권장), 사전 해시판 포함 |
 | 공개키 서명 | SLH-DSA (SHA2/SHAKE 192·256 [s/f]) | Cat. 3 / 5 | 사전 해시판 포함 |
 | 공개키 키 공유 | ML-KEM (768 / 1024) | Cat. 3 / 5 | - |
-| 공통키 블록 암호 | AES-192/256, Camellia-192/256 | Cat. 3 / 5 | 스트림 암호는 해당 없음 |
+| 블록 암호 | AES-192/256, Camellia-192/256 | Cat. 3 / 5 | 스트림 암호는 해당 없음 |
 | 해시 함수 | SHA-384/512, SHA3-384/512, SHAKE256 | Cat. 4 / 5 | SHAKE256은 해시 길이 384비트 이상 |
 | 이용 모드 / MAC / 인증 암호 | CBC, CFB, CTR, OFB, XTS, CCM, GCM / CMAC, HMAC / ChaCha20-Poly1305 | 조합 암호 준용 / Cat. 3·5 / Cat. 5 | HMAC 키 길이는 192비트 이상 |
 
