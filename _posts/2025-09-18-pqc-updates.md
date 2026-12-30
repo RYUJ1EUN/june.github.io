@@ -7,6 +7,63 @@ tags: [Cryptography, PQC]
 categories: [Research]
 ---
 
+### 26.12.25 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+
+갑자기 제미나이도 암호 연구 지원 제한 건다고 발표함
+
+- [Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/)
+- [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+
+<br>
+<br>
+---
+
+
+### 26.12.25 [CRYPTREC暗号リスト(電子政府推奨暗号リスト)](https://www.cryptrec.go.jp/list.html)
+
+일본에서 정부기관 등이 정보시스템을 조달할 때 사용할 암호 기술을 선택하기 위해 참조해야 하는 목록의 개정안을 발표함
+
+- 공개키 암호
+    * 서명: DSA(NIST FIPS 186-5에서 폐지되었으나 유지), ECDSA, EdDSA, RSA-PSS, RSASSA-PKCS1-v1_5
+    * 암호화: RSA-OAEP
+    * 키 공유: DH, ECDH(MAC은 HMAC 또는 CMAC 한정)
+- 대칭키 암호
+    * 128비트 블록 암호: AES, Camellia
+    * 스트림 암호: KCipher-2
+- 해시 함수: SHA-256/384/512, SHA-512/256, SHA3-256/384/512, SHAKE128/256(해시 길이 256비트 이상)
+- 암호 이용 모드: 암호화(CBC, CFB, CTR, OFB, XTS-스토리지 전용), 인증 포함(CCM, GCM-IV 96비트 권장)
+- 기타: MAC(CMAC, HMAC), 인증 암호(ChaCha20-Poly1305), 엔티티 인증
+
+
+- PQC
+
+| 기술 분류 | 암호 기술 | 보안 카테고리 | 비고 |
+| --- | --- | --- | --- |
+| 공개키 서명 | ML-DSA (44 / 65 / 87) | Cat. 1·2 / 3 / 5 | 가급적 65 또는 87 권장(장기 보호 데이터 강력 권장), 사전 해시판 포함 |
+| 공개키 서명 | SLH-DSA (SHA2/SHAKE 192·256 [s/f]) | Cat. 3 / 5 | 사전 해시판 포함 |
+| 공개키 키 공유 | ML-KEM (768 / 1024) | Cat. 3 / 5 | - |
+| 공통키 블록 암호 | AES-192/256, Camellia-192/256 | Cat. 3 / 5 | 스트림 암호는 해당 없음 |
+| 해시 함수 | SHA-384/512, SHA3-384/512, SHAKE256 | Cat. 4 / 5 | SHAKE256은 해시 길이 384비트 이상 |
+| 이용 모드 / MAC / 인증 암호 | CBC, CFB, CTR, OFB, XTS, CCM, GCM / CMAC, HMAC / ChaCha20-Poly1305 | 조합 암호 준용 / Cat. 3·5 / Cat. 5 | HMAC 키 길이는 192비트 이상 |
+
+
+
+<br>
+<br>
+---
+
+
+### 26.12.25 (기업) PQC 전환 가이드 및 CBOM tool 공개
+
+
+- [Post-quantum transition guide](https://pq.cryptography.consulting/)
+- [qnsqy-cbom](https://github.com/quantumsequrity/qnsqy-cbom)
+
+<br>
+<br>
+---
+
+
 ### 26.12.22 [Congress of the United States Washington, DC 20515](https://financialservices.house.gov/uploadedfiles/2026_12_22_house_letter_to_financial_services_leaders.pdf)
 
 - 금융 서비스 리더에게 PQC 즉시 전환을 촉구하는 서한
