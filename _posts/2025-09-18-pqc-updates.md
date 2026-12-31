@@ -7,6 +7,51 @@ tags: [Cryptography, PQC]
 categories: [Research]
 ---
 
+### 26.12.30 미국의 PQC 전환 타임라인 (세부) 변경
+
+##### NIST
+
+- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)
+    * 미국 정부는 미국 프런티어 SI 연구소들의 수학적 발견을 통해 일부 공개키 암호에 위험을 초래하는 새로운 결과가 드러났다고 판단함
+    * 다음 암호 알고리즘을 **앞당겨진 일정에 따라 PQC로 전환할 것을 권고**한다.
+        - DSA(디지털 서명 알고리즘)
+        - 사용 중단 권고된 Diffie-Hellman 그룹(예: IKE 그룹 22, 23, 24)
+        - 타원곡선 페어링 기반 암호
+        - P-384, P-521 이외의 소수체 타원곡선 기반 암호(예: ECDH P-256, ECDSA P-256, Ed25519)
+    * 위 알고리즘 중 DSA, 사용 중단 권고된 Diffie-Hellman 그룹, 페어링 기반 암호가 가장 취약함
+    * 타원곡선 암호는 NSA의 CSA와 NIST 및 CISA의 지침에 따라 신속히 전환해야 함
+- [Accelerating Cryptographic Algorithm Transition Timelines](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition)
+    * 즉시
+        - P-256, Ed25519를 포함한 384비트 미만의 곡선에서 정의되는 타원곡선 암호화/서명 비권장
+        - FIPS 186 매개변수를 사용하는 Finite-field Diffie-Hellman, MQV 금지
+    * 27.12.31. 이후
+        - 위 타원곡선 암호화/서명 금지, 복호화/검증만 허용
+    * 28.12.31. 이후
+        - RSA, P-384 및 그보다 큰 곡선을 사용하는 타원 곡선 암호화 등 양자 공격에 취약한 기타 공개 키 알고리즘의 사용 비권장
+    * 2032.12.31. 이후
+        - 양자 공격에 취약한 공개 키 알고리즘은 전반 금지
+- 동일 내용: [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+    * 위 링크의 구체적인 타임라인: [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions/timelines#cas-data)
+
+##### 관련 문서
+
+- [Timelines for migration to post-quantum cryptography](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)
+- [NCSC statement on algorithms requiring post-quantum cryptography migration](https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration)
+
+##### 유럽 반응
+
+영국 NCSC는 미국 발표를 받아들이면서도 기존 전환 일정을 바꾸지 않음
+* 2028년: 목표 설정, 암호 의존 시스템의 전반적 식별·평가, 초기 계획 수립
+* 2031년: 핵심 자산에 대한 최우선 전환 완료, 인프라 준비, 계획 구체화
+* 2035년: 모든 시스템·서비스·제품의 전환 완료
+
+- 26.06.22 [EO 14412: Securing the Nation Against Advanced Cryptographic Attacks](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks)
+- 26.12.30 기사 [NSA names encryption at risk from AI, and much of the web relies on it](https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027)
+
+<br>
+<br>
+---
+
 ### 26.12.25 [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
 갑자기 제미나이도 암호 연구 지원 제한 건다고 발표함
